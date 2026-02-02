@@ -1,0 +1,5 @@
+{
+  "name": "Sổ Ghi Chép Thi Đấu",
+  "description": "Ứng dụng quản lý điểm số và diễn biến sự kiện thi đấu dành cho giáo viên. Hỗ trợ ghi chép theo thời gian thực, tự động tính tổng điểm và lưu trữ lịch sử.",
+  "requestFramePermissions": []
+}
